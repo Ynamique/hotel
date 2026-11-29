@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的房间 - 新迪亚酒店</title>
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <header class="top"><h1>新迪亚酒店 <small>住客服务</small></h1></header>
+  <div class="container" style="max-width:640px;">
+    <div class="card">
+      <div class="guest-head">
+        <div>
+          <h2 style="margin:0;">欢迎，<span id="gGuest"></span></h2>
+          <p id="gRoomMeta" class="meta"></p>
+        </div>
+        <button class="small" onclick="doLogout()">退出登录</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>我的房间</h2>
+      <div id="roomInfo"></div>
+    </div>
+
+    <div class="card">
+      <h2>客房服务</h2>
+      <div class="form-grid">
+        <div class="full"><label>送物内容（申请送物时填写）</label><input id="svContent" placeholder="如：矿泉水 × 2"></div>
+      </div>
+      <div class="actions">
+        <button id="btnClean" class="primary">申请客房打扫</button>
+        <button id="btnDnd">免打扰：关</button>
+        <button id="btnDelivery">申请送物</button>
+      </div>
+    </div>
+  </div>
+  <script src="common.js?v=4"></script>
+  <script src="guest.js?v=4"></script>
+</body>
+</html>

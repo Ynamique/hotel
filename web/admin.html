@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>房态总览 - 新迪亚酒店</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script>
+    window.addEventListener('error', function (e) {
+      var g = document.getElementById('grid');
+      if (g) g.innerHTML = '<div style="color:#c0392b;padding:20px;font-size:14px;line-height:1.8;">⚠ 脚本报错：' + e.message +
+        '<br><small>文件：' + ((e.filename || '').split('/').pop() || '?') + ' 第 ' + (e.lineno || '?') + ' 行</small></div>';
+    });
+  </script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">新迪亚酒店</div>
+      <div class="sidebar-user"><span id="sideUser">管理员</span><button class="small" onclick="doLogout()">退出</button></div>
+      <ul class="side-menu">
+        <li><a href="admin_checkin.html">入住办理</a></li>
+        <li>
+          <a href="javascript:void(0)" class="sub-toggle open" onclick="toggleSub(this)">房间状态 <span class="arrow">▾</span></a>
+          <ul class="submenu" style="display:block">
+            <li><a href="admin.html" class="active">查看状态</a></li>
+            <li><a href="admin_booking.html">房间预定</a></li>
+            <li><a href="admin_checkout.html">办理退房</a></li>
+          </ul>
+        </li>
+        <li><a href="admin_customers.html">客户信息查看</a></li>
+        <li><a href="admin_mailbox.html">管理员信箱</a></li>
+      </ul>
+    </aside>
+    <div class="main">
+      <div class="container">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <h2 style="margin:0;">房态总览（实时刷新）</h2>
+            <button id="btnRefresh" class="small">刷新</button>
+          </div>
+          <div class="legend" style="margin-bottom:16px;">
+            <span class="lg"><i class="dot clean"></i>可售</span>
+            <span class="lg"><i class="dot occupied"></i>在住</span>
+            <span class="lg"><i class="dot dirty"></i>待清洁</span>
+            <span class="lg"><i class="dot maint"></i>维修</span>
+            <span class="lg"><i class="dot reserved"></i>已预订</span>
+            <span class="lg"><span class="badge badge-dnd">免打扰</span>免打扰中</span>
+          </div>
+          <div id="grid" class="grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="common.js?v=4"></script>
+  <script src="admin.js?v=5"></script>
+</body>
+</html>

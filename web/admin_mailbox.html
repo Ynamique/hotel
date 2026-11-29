@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理员信箱 - 新迪亚酒店</title>
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">新迪亚酒店</div>
+      <div class="sidebar-user"><span id="sideUser">管理员</span><button class="small" onclick="doLogout()">退出</button></div>
+      <ul class="side-menu">
+        <li><a href="admin_checkin.html">入住办理</a></li>
+        <li>
+          <a href="javascript:void(0)" class="sub-toggle" onclick="toggleSub(this)">房间状态 <span class="arrow">▾</span></a>
+          <ul class="submenu" style="display:none">
+            <li><a href="admin.html">查看状态</a></li>
+            <li><a href="admin_booking.html">房间预定</a></li>
+            <li><a href="admin_checkout.html">办理退房</a></li>
+          </ul>
+        </li>
+        <li><a href="admin_customers.html">客户信息查看</a></li>
+        <li><a href="admin_mailbox.html" class="active">管理员信箱</a></li>
+      </ul>
+    </aside>
+    <div class="main">
+      <div class="container">
+        <div class="card">
+          <h2>管理员信箱</h2>
+          <div id="list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="common.js?v=4"></script>
+  <script src="admin_mailbox.js?v=4"></script>
+</body>
+</html>

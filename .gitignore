@@ -1,0 +1,14 @@
+# 编译产物
+out/
+
+# run.bat 每次自动生成的源文件清单
+sources.txt
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统文件
+Thumbs.db
+.DS_Store
